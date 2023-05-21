@@ -9,22 +9,22 @@ Why bother to think the menu?
 Just let us decide!
 
 
-## Contributors
+## [Contributors](역할분담)
 
-1. [정승희]()
+- [정승희]()
   - 기능구현
     - 세부적인 본코드 제작(굉장히 상세하게)
     - mode3 구현
   - README.md
 
-2. [최정환]()
+- [최정환]()
   - Repo Owner
   - WIKI 관리
   - Menu Interface 구현
   - mode1 구현
   - FILE IO 구현
 
-3. [정현준]()
+- [정현준]()
   - 로고제작
   - mode2 구현
     - FILE IO 포함

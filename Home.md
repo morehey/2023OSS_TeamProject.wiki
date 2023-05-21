@@ -33,9 +33,9 @@ Just let us decide!
 
  
 ## 소개
----
-메뉴 추천 기능이 있는 KIOSK
 
+메뉴 추천 기능이 있는 KIOSK
+---
 ### mode 1
 
 - 메뉴판 변경하기

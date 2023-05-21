@@ -17,14 +17,14 @@ Just let us decide!
     - mode3 구현
   - README.md
 
-2. [최정환](morehey.github.io): 역할2
+2. [최정환](morehey.github.io)
   - Repo Owner
   - WIKI 관리
   - Menu Interface 구현
   - mode1 구현
   - FILE IO 구현
 
-3. [정현준](juno5626.github.io): 역할3
+3. [정현준](juno5626.github.io)
   - 로고제작
   - mode2 구현
     - FILE IO 포함

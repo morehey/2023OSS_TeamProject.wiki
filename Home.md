@@ -12,7 +12,7 @@ Just let us decide!
 ## Contributors
 
 1. [정승희](SeungheeJeongHL.github.io)
-  - 기능구현
+  -- 기능구현
     - 세부적인 본코드 제작(굉장히 상세하게)
     - mode3 구현
   - README.md

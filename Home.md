@@ -11,20 +11,20 @@ Just let us decide!
 
 ## Contributors
 
-1. [정승희](SeungheeJeongHL.github.io)
+1. [정승희]()
   - 기능구현
     - 세부적인 본코드 제작(굉장히 상세하게)
     - mode3 구현
   - README.md
 
-2. [최정환](morehey.github.io)
+2. [최정환]()
   - Repo Owner
   - WIKI 관리
   - Menu Interface 구현
   - mode1 구현
   - FILE IO 구현
 
-3. [정현준](juno5626.github.io)
+3. [정현준]()
   - 로고제작
   - mode2 구현
     - FILE IO 포함
@@ -35,7 +35,7 @@ Just let us decide!
 ## 소개
 ---
 메뉴 추천 기능이 있는 KIOSK
----
+
 ### mode 1
 
 - 메뉴판 변경하기

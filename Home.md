@@ -33,7 +33,7 @@ Just let us decide!
 
  
 ## 소개
-
+---
 메뉴 추천 기능이 있는 KIOSK
 ---
 ### mode 1

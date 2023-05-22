@@ -58,7 +58,7 @@ Just let us decide!
 
 -환경 : VS code, Git
 
-## [코드설명]()
+## [코드설명](코드설명)
 - [Mode 1]() 🍽️
 - [Mode 2]() 🏆
 - [Mode 3]() 🧺

@@ -57,3 +57,5 @@ Just let us decide!
 -언어 : C언어
 
 -환경 : VS code, Git
+
+## [코드설명]

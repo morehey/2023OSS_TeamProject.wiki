@@ -47,6 +47,11 @@ Just let us decide!
   - 현재 장바구니 저장
   - 포인트 적립하기
 
+## [코드설명](코드설명)
+- [Mode 1]() 🍽️
+- [Mode 2]() 🏆
+- [Mode 3]() 🧺
+
 ## 로고
 
 ![OSS 팀프로젝트 로고](https://user-images.githubusercontent.com/126431810/236668670-66d798cb-6205-4a3e-8e20-11f171eafdcb.png)
@@ -57,8 +62,3 @@ Just let us decide!
 -언어 : C언어
 
 -환경 : VS code, Git
-
-## [코드설명](코드설명)
-- [Mode 1]() 🍽️
-- [Mode 2]() 🏆
-- [Mode 3]() 🧺

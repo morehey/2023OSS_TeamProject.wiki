@@ -48,9 +48,9 @@ Just let us decide!
   - 포인트 적립하기
 
 ## [코드설명](코드설명)
-- [Mode 1](MODE1) 🍽️
-- [Mode 2](MODE2) 🏆
-- [Mode 3](MODE3) 🧺
+- [Mode 1](MODE_1) 🍽️
+- [Mode 2](MODE_2) 🏆
+- [Mode 3](MODE_3) 🧺
 
 ## 로고
 
